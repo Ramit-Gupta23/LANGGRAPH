@@ -4,7 +4,11 @@
     "0_graph": "./module_1/0_graph_state_str.py:graph",
     "1_graph": "./module_1/1_graph_state_dict.py:graph",
     "2_graph": "./module_1/2_graph_state_conditional_edge.py:graph",
-    "3_graph": "./module_1/3_graph_state_model.py:graph"
+    "3_graph": "./module_1/3_graph_state_model.py:graph",
+    "4_graph": "./module_1/4_graph_state_message_state.py:graph",
+    "5_graph": "./module_1/5_graph_model_tool.py:graph",
+    "6_graph": "./module_1/6_graph_tool_call.py:graph",
+    "7_graph": "./module_1/7_graph_agent.py:graph"
   },
   "env": ".env"
 }
