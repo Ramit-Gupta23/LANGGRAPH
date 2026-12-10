@@ -8,7 +8,8 @@
     "4_graph": "./module_1/4_graph_state_message_state.py:graph",
     "5_graph": "./module_1/5_graph_model_tool.py:graph",
     "6_graph": "./module_1/6_graph_tool_call.py:graph",
-    "7_graph": "./module_1/7_graph_agent.py:graph"
+    "7_graph": "./module_1/7_graph_agent.py:graph",
+    "8_graph": "./module_1/8_grapg_agent_memory.py:graph"
   },
   "env": ".env"
 }
